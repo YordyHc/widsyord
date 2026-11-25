@@ -4,6 +4,18 @@
 
 Su funcionamiento es sencillo: selecciona uno de los diseños disponibles, introduce el enlace de un canal de YouTube, visualiza cómo quedará el widget y genera el código necesario para integrarlo en tu página web.
 
+## Demo
+
+Puedes probar la aplicación en línea:
+
+### [Ver demo de Widsyord](https://widsyord.vercel.app/)
+
+Desde la demo puedes seleccionar uno de los diseños, introducir un canal de YouTube y visualizar el resultado antes de generar el código del widget.
+
+## Vista previa de la aplicación
+
+![INTERFAZ INICIAL](public/imgs/readme/widsyord1.png)
+
 ## Características
 
 - **Cuatro diseños disponibles:** explora diferentes apariencias para presentar el contenido de un canal de YouTube.
@@ -12,10 +24,6 @@ Su funcionamiento es sencillo: selecciona uno de los diseños disponibles, intro
 - **Generación de código:** crea el código necesario para insertar el widget en tu sitio web.
 - **Copia de código:** copia fácilmente el código generado para utilizarlo donde lo necesites.
 - **Interfaz intuitiva:** disfruta de un proceso sencillo que no requiere conocimientos avanzados de programación para crear un widget.
-
-## Vista previa de la aplicación
-
-![INTERFAZ INICIAL](public/imgs/readme/widsyord1.png)
 
 ## ¿Cómo utilizar Widsyord?
 
