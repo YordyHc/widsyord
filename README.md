@@ -1,27 +1,60 @@
-# CREADOR DE WIDGET DE YOUTUBE
+# Widsyord – Creador de widgets para YouTube
 
-**Descripción:**  
-Esta es una herramienta sencilla y eficiente para generar widgets personalizados de canales de YouTube. Este proyecto permite a los usuarios crear widgets que muestren videos, listas de reproducción o canales de YouTube mediante la inserción del link del canal, la aplicacion generará un script HTML para integrar en tu proyecto.
-Aun en proceso de despliegue.
+**Widsyord** es una aplicación web que permite crear widgets personalizados para mostrar información y videos de canales de YouTube en cualquier sitio web.
 
-### Imagen de referencia
-![Captura de pantalla 2025-04-02 202518](https://github.com/user-attachments/assets/6e1ef0db-a838-4258-9f3a-0ec1e628c0f0)
-
----
-
-### TECNOLOGÍAS USADAS
-- **PHP**
-- **HTML**
-- **CSS**
-- **Javascript**
-- **Bootstrap**
-  
----
+Su funcionamiento es sencillo: selecciona uno de los diseños disponibles, introduce el enlace de un canal de YouTube, visualiza cómo quedará el widget y genera el código necesario para integrarlo en tu página web.
 
 ## Características
 
-- **Generación de Widgets**: Crea widgets de YouTube para videos, listas de reproducción o canales.
-- **Fácil de Integrar**: Solo necesitas copiar y pegar el código generado en tu proyecto web.
-- **Interfaz Amigable**: Generador visual fácil de usar que permite elegir el tipo de contenido a mostrar.
+- **Cuatro diseños disponibles:** explora diferentes apariencias para presentar el contenido de un canal de YouTube.
+- **Validación de canales:** introduce el enlace de un canal y comprueba si es válido.
+- **Vista previa en tiempo real:** visualiza el diseño seleccionado junto con la información y los videos del canal.
+- **Generación de código:** crea el código necesario para insertar el widget en tu sitio web.
+- **Copia de código:** copia fácilmente el código generado para utilizarlo donde lo necesites.
+- **Interfaz intuitiva:** disfruta de un proceso sencillo que no requiere conocimientos avanzados de programación para crear un widget.
 
-**Eso es todo**
+## Vista previa de la aplicación
+
+![INTERFAZ INICIAL](public/imgs/readme/widsyord1.png)
+
+## ¿Cómo utilizar Widsyord?
+
+Crear un widget es un proceso de cuatro pasos:
+
+1. **Selecciona un diseño:** explora los cuatro diseños disponibles y elige el que mejor se adapte a tu sitio web.
+2. **Introduce tu canal:** pega el enlace de tu canal de YouTube y selecciona la opción **Comprobar** para validar el enlace.
+3. **Visualiza el resultado:** revisa la vista previa con la información y los videos del canal. Si estás conforme, selecciona **Crear widget**.
+4. **Integra el widget:** copia el código generado y pégalo en el lugar de tu sitio web donde quieras mostrarlo.
+   ![SCRIPT DE WIDGET GENERADO](public/imgs/readme/widsyord4.png)
+   > **Nota:** Es necesario contar con conexión a internet para consultar la información del canal de YouTube y mostrar correctamente el contenido del widget.
+
+## Tecnologías utilizadas
+
+La versión actual de Widsyord está desarrollada con las siguientes tecnologías:
+
+| Tecnología   | Uso                                        |
+| ------------ | ------------------------------------------ |
+| React        | Construcción de la interfaz de usuario.    |
+| JavaScript   | Lógica y funcionalidades de la aplicación. |
+| HTML5        | Estructura de la aplicación.               |
+| CSS3         | Estilos y presentación visual.             |
+| Bootstrap    | Componentes y diseño adaptable.            |
+| Vite         | Entorno de desarrollo y compilación.       |
+| React Router | Navegación entre vistas.                   |
+| Font Awesome | Iconografía de la interfaz.                |
+
+La información de los canales y sus videos se obtiene mediante un servicio web.
+
+## Evolución del proyecto
+
+Widsyord comenzó como una aplicación desarrollada con **PHP, HTML, CSS, JavaScript y Bootstrap**.
+
+Posteriormente, el proyecto fue reorganizado y migrado a **React**, manteniendo su propósito original e incorporando una estructura orientada a la selección de diseños, la visualización previa y la generación del código de los widgets.
+
+Esta evolución permitió modernizar la aplicación y organizar mejor sus componentes y funcionalidades.
+
+## 📌 Requisitos
+
+- Un navegador web moderno.
+- Conexión a internet para consultar la información de YouTube.
+- Un sitio web donde insertar el código generado.
